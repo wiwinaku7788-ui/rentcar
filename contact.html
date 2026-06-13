@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RENTAL MOBIL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="">
+      <div class="max-w-6xl mx-auto px-6 py-5">
+        <div
+          class="flex justify-between items-center bg-gray-200 shadow-md h-16 py-6 rounded-full"
+        >
+          <div>
+            <img src="gambar/logo.png" alt="Logo" class="h-8 md:h-10" />
+          </div>
+          <div
+            class="flex justify-between items-center hidden md:flex gap-8 font-medium"
+          >
+            <a
+              href="index.html"
+              class="relative hover:text-gray-500 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-gray-500 after:transition-all after:duration-300 hover:after:w-full"
+              >Home</a
+            >
+            <a
+              href="list.html"
+              class="relative hover:text-gray-500 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-gray-500 after:transition-all after:duration-300 hover:after:w-full"
+              >List</a
+            >
+            <a
+              href="tentang.html"
+              class="relative hover:text-gray-500 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-gray-500 after:transition-all after:duration-300 hover:after:w-full"
+              >About us</a
+            >
+            <a
+              href="contact.html"
+              class="relative hover:text-gray-500 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-gray-500 after:transition-all after:duration-300 hover:after:w-full"
+              >Contact</a
+            >
+          </div>
+          <div class="hidden md:flex items-center pr-10 md:pr-10">
+            <a
+              href="#"
+              class="bg-gray-800 py-2 px-6 rounded-md text-white font-medium"
+              >Dowload App</a
+            >
+          </div>
+          <button class="md:hidden text-3xl text-gray-800 pr-8">
+            <i class="fa fa-bars" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <section>
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="relative">
+          <img
+            src="gambar/contact.png"
+            alt="Logo"
+            class="rounded-lg brightness-50"
+          />
+          <div
+            class="absolute inset-0 flex flex-col md:flex-col gap-4 justify-center items-center"
+          >
+            <h2
+              class="text-3xl md:text-5xl font-semibold text-white pt-8 opacity-80"
+            >
+              Ready to book your next ride?
+            </h2>
+            <p class="text-center text-gray-400">
+              Get in touch with our team for vehicle availability, pricing
+              information, and personalized rental assistance.
+            </p>
+            <a
+              href="#"
+              class="border border-gray-500 rounded-full py-3 px-5 md:py-4 md:px-6 text-gray-200 font-semibold"
+              >Contact Now</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-10">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="overflow-hidden rounded-3xl shadow-lg">
+          <div class="grid md:grid-cols-2">
+            <div class="bg-gray-800 text-white p-8 md:p-12">
+              <span
+                class="text-sm font-semibold uppercase tracking-wider text-gray-300"
+              >
+                Contact
+              </span>
+
+              <h2 class="mt-3 text-4xl font-bold">
+                Ready to Book Your Next Ride?
+              </h2>
+
+              <p class="mt-4 text-gray-300">
+                Contact us today and let our team help you find the perfect
+                vehicle for your journey. We're ready to assist you with fast
+                and reliable service.
+              </p>
+
+              <div class="mt-10 space-y-5">
+                <div class="flex items-center gap-4">
+                  <div
+                    class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center"
+                  >
+                    <i class="fa fa-phone" aria-hidden="true"></i>
+                  </div>
+                  <span>+62 813-5070-8909</span>
+                </div>
+
+                <div class="flex items-center gap-4">
+                  <div
+                    class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center"
+                  >
+                    <i class="fa fa-envelope" aria-hidden="true"></i>
+                  </div>
+                  <span>info@rentalcar.com</span>
+                </div>
+
+                <div class="flex items-center gap-4">
+                  <div
+                    class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center"
+                  >
+                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                  </div>
+                  <span>Pontianak, Indonesia</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white p-8 md:p-12">
+              <form class="space-y-5">
+                <div>
+                  <label class="block font-medium mb-2"> Full Name </label>
+                  <input
+                    type="text"
+                    placeholder="Enter your name"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-gray-800"
+                  />
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block font-medium mb-2"> Email </label>
+                    <input
+                      type="email"
+                      placeholder="email@example.com"
+                      class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-gray-800"
+                    />
+                  </div>
+
+                  <div>
+                    <label class="block font-medium mb-2"> Phone Number </label>
+                    <input
+                      type="tel"
+                      placeholder="+62..."
+                      class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-gray-800"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block font-medium mb-2"> Message </label>
+                  <textarea
+                    rows="4"
+                    placeholder="Tell us about your rental needs..."
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-gray-800"
+                  ></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  class="w-full bg-gray-800 text-white py-3 rounded-lg font-semibold hover:bg-gray-700 transition duration-300"
+                >
+                  Send Request
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-10">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-10">
+          <h2 class="text-4xl font-bold">Our Location</h2>
+
+          <p class="text-gray-500 mt-4">
+            Visit our office or contact us for more information.
+          </p>
+        </div>
+
+        <div class="overflow-hidden rounded-2xl shadow-lg">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d167760.39940543257!2d109.27442190840168!3d0.014294317282307177!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e1d58f604b0799b%3A0x511ef9501fc9ffe3!2sPontianak%2C%20Kota%20Pontianak%2C%20Kalimantan%20Barat!5e0!3m2!1sid!2sid!4v1781276066670!5m2!1sid!2sid"
+            width="100%"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-6">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex justify-center items-center pb-4">
+          <h2 class="text-3xl md:text-4xl font-semibold">
+            Frequently Asked Questions
+          </h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div
+            class="flex flex-col gap-2 text-white bg-gray-900 px-4 rounded-lg py-4"
+          >
+            <h2 class="text-2xl font-semibold">How do I book a car?</h2>
+            <p class="text-gray-500">
+              You can book a vehicle by filling out the contact form or
+              contacting us directly via phone or WhatsApp.
+            </p>
+          </div>
+          <div
+            class="flex flex-col gap-2 text-white bg-gray-900 px-4 rounded-lg py-4"
+          >
+            <h2 class="text-2xl font-semibold">What documents are required?</h2>
+            <p class="text-gray-500">
+              A valid driver's license and identification card are required for
+              all rentals.
+            </p>
+          </div>
+          <div
+            class="flex flex-col gap-2 text-white bg-gray-900 px-4 rounded-lg py-4"
+          >
+            <h2 class="text-2xl font-semibold">
+              Do you offer driver services?
+            </h2>
+            <p class="text-gray-500">
+              Yes, professional driver services are available upon request.
+            </p>
+          </div>
+
+          <div
+            class="flex flex-col gap-2 text-white bg-gray-900 px-4 rounded-lg py-4"
+          >
+            <h2 class="text-2xl font-semibold">
+              Can I rent a car for multiple days?
+            </h2>
+            <p class="text-gray-500">
+              Absolutely. We offer daily, weekly, and long-term rental options.
+            </p>
+          </div>
+          <div
+            class="flex flex-col gap-2 text-white bg-gray-900 px-4 rounded-lg py-4"
+          >
+            <h2 class="text-2xl font-semibold">Are your vehicles insured?</h2>
+            <p class="text-gray-500">
+              Yes, all our vehicles are regularly maintained and covered by
+              insurance.
+            </p>
+          </div>
+          <div
+            class="flex flex-col gap-2 text-white bg-gray-900 px-4 rounded-lg py-4"
+          >
+            <h2 class="text-2xl font-semibold">
+              Do you provide airport pickup services?
+            </h2>
+            <p class="text-gray-500">
+              Yes, we offer airport pickup and drop-off services to make your
+              travel experience more convenient.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16">
+      <div class="max-w-7xl mx-auto">
+        <div
+          class="grid grid-cols-2 md:grid-cols-4 gap-6 px-5 border-b border-gray-500 pb-10"
+        >
+          <div class="flex flex-col gap-4">
+            <img
+              src="gambar/logo.png"
+              alt="Ilustrasi"
+              class="w-[250px] object-cover"
+            />
+            <p class="text-gray-500 pl-9">
+              We offer reliable and affordable car rental services with a fleet
+              of well-maintained vehicles, ensuring comfort, safety, and
+              convenience for every journey you take.
+            </p>
+          </div>
+          <div class="flex flex-col gap-4 pl-20">
+            <p class="py-3 font-semibold">Company</p>
+            <a href="#">List</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+          </div>
+          <div class="flex flex-col gap-4">
+            <p class="py-3 font-semibold">Know More</p>
+            <a href="#">Support</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & conditions</a>
+          </div>
+          <div class="flex flex-col gap-4">
+            <p class="py-3 font-semibold">Help</p>
+            <p class="">+62 813-5070-8909</p>
+            <p>wiwin800890@gmail.com</p>
+            <p>Pontianak</p>
+            <div class="flex flex-row gap-6">
+              <a href="#"
+                ><i class="fa fa-instagram text-3xl" aria-hidden="true"></i
+              ></a>
+              <a href="#"
+                ><i class="fa fa-facebook text-3xl" aria-hidden="true"></i
+              ></a>
+              <a href="#"
+                ><i class="fa fa-youtube-play text-3xl" aria-hidden="true"></i
+              ></a>
+              <a href="#"
+                ><i class="fa fa-twitter text-3xl" aria-hidden="true"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-2">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex justify-center items-center">
+          <p class="font-semibold">2026 “Rental Car” All Rights Received</p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
